@@ -5,11 +5,16 @@
 [Visit Wryt](https://wryt.freedev.app/)
 
 Role: admin
+
 Username: john
+
 Password: john12345
 
+
 Role: user
+
 Username: lucas
+
 Password: lucas12345
 
 ## Project Background
